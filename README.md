@@ -6,7 +6,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/taguianas)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%203%25-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/anastagui)
-[![Email](https://img.shields.io/badge/Email-atagui.ir2027%40esaip.org-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atagui.ir2027@esaip.org)
 
 </div>
 
@@ -18,7 +17,6 @@ I'm a 4th-year engineering student specializing in **Cybersecurity & Networks** 
 
 I'm passionate about **Blue Team / SOC operations** : building detection pipelines, automating incident response, and simulating real-world attack scenarios in my homelab. I hold a **CEH (EC-Council)** and a **Google Cybersecurity Certificate**, and I'm actively hunting on TryHackMe (Top 2%) & Hack The Box.
 
-> 🎯 Currently seeking a **12-month SOC Alternance** starting at september 2026.
 
 ---
 
@@ -124,7 +122,6 @@ Full-stack end-to-end encryption application with a hardened REST API, covering 
 
 <div align="center">
 
-*🔍 Open to SOC Alternance opportunities, 12 months, 3 weeks on / 1 week school*
 
 **Let's connect and build more secure systems together.**
 
